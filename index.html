@@ -3,7 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Simulador Montecarlo Pokemon TCGP - Christian Lagunes</title>
+<title>Simulador Montecarlo Pokémon TCG Pocket: ¿cuántos sobres para completar la colección?</title>
+<meta name="description" content="Simulador Montecarlo gratis de Pokémon TCG Pocket. Calcula cuántos sobres necesitas abrir para completar cada expansión, con las tasas reales de aparición por rareza.">
+<meta name="keywords" content="Pokémon TCG Pocket, simulador, Montecarlo, sobres, completar colección, tasas de aparición, pull rates, Genetic Apex, La Leyenda del Mar Plateado">
+<meta name="author" content="Christian Lagunes">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Simulador Montecarlo Pokémon TCG Pocket">
+<meta property="og:description" content="¿Cuántos sobres necesitas para completar la expansión? Simúlalo con las tasas reales por rareza.">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Simulador Montecarlo Pokémon TCG Pocket">
+<meta name="twitter:description" content="¿Cuántos sobres necesitas para completar la expansión? Simúlalo con las tasas reales por rareza.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Simulador Montecarlo Pokémon TCG Pocket","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"es","author":{"@type":"Person","name":"Christian Lagunes"},"description":"Simulador Montecarlo que calcula cuántos sobres de Pokémon TCG Pocket necesitas abrir para completar cada expansión, con las tasas reales de aparición por rareza.","offers":{"@type":"Offer","price":"0","priceCurrency":"MXN"}}
+</script>
 <style>
   body{font-family:Arial,sans-serif;background-color:#FFCB05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='60' r='28' fill='none' stroke='%23ffffff' stroke-opacity='0.25' stroke-width='4'/%3E%3Crect x='32' y='56' width='56' height='8' fill='%23ffffff' fill-opacity='0.25'/%3E%3Ccircle cx='60' cy='60' r='8' fill='%23ffffff' fill-opacity='0.25'/%3E%3C/svg%3E");margin:0;padding:20px}
   .firma{position:fixed;top:12px;right:16px;background:rgba(255,255,255,.95);padding:8px 12px;border-radius:10px;font-size:12px;text-align:right;z-index:99;box-shadow:0 2px 8px rgba(0,0,0,.2)}
@@ -130,6 +144,7 @@ const EXP = {
   Dominador:{c123:[["♦",66,100]],c4:[["♦♦",51,89.99],["♦♦♦",28,5],["♦♦♦♦",10,1.667],["★",24,2.572],["★★",22,0.5],["★★★",2,0.222],["👑",2,0.04]],c5:[["♦♦",51,59.998],["♦♦♦",28,20],["♦♦♦♦",10,6.667],["★",24,10.286],["★★",22,2],["★★★",2,0.889],["👑",2,0.16]]},
   Rocket:{c123:[["♦",32,100]],c4:[["♦♦",26,89.99],["♦♦♦",8,5],["♦♦♦♦",6,1.667],["★",6,2.572],["★★",15,0.5],["★★★",1,0.222],["👑",2,0.04]],c5:[["♦♦",26,59.998],["♦♦♦",8,20],["♦♦♦♦",6,6.667],["★",6,10.286],["★★",15,2],["★★★",1,0.889],["👑",2,0.16]]},
   Dual:{c123:[["♦",57,100]], c4:[["♦♦",42,89.99],["♦♦♦",20,5],["♦♦♦♦",12,1.667],["★",24,2.572],["★★",30,0.5],["★★★",1,0.222],["👑",3,0.04]], c5:[["♦♦",42,60],["♦♦♦",20,20],["♦♦♦♦",12,6.667],["★",24,10.286],["★★",30,2],["★★★",1,0.889],["👑",3,0.16]]},
+  Mar:{c123:[["♦",44,100]],c4:[["♦♦",28,89.99],["♦♦♦",10,5.0],["♦♦♦♦",6,1.667],["★",10,2.572],["★★",15,0.5],["★★★",1,0.222],["👑",2,0.04]],c5:[["♦♦",28,60.0],["♦♦♦",10,20.0],["♦♦♦♦",6,6.667],["★",10,10.286],["★★",15,2.0],["★★★",1,0.889],["👑",2,0.16]]},
 };
 for(const k in EXP){
   for(const slot of ['c123','c4','c5']){
@@ -192,7 +207,7 @@ const OPCIONES=[
 ["Mega","MegaAscenso",226,284],["Fuego","Fuego Carmesi",69,88],["Desfile","Desfile de Ensueño",155,206],["Encantos","Encantos de Paldea",93,117],
 ["Megavariocolor","Megavariocolor",69,88],["Aura","Aura Pulsante",155,207],["Impulso","Impulso Paradojico",74,95],
 ["Maravillas","Maravillas Cotidianas",69,91],["Dominador","Dominador de los Cielos",155,205],["Rocket","La Ambición del Equipo Rocket",72,96],
-["Dual","Fusion Dual",131,219],
+["Dual","Fusion Dual",131,219],["Mar","La Leyenda del Mar Plateado",88,116],
   
 ];
 function getK(tipo){ return 1; }
